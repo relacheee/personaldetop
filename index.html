@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal de TOP by Theo & Tzepy | Închiriere Ospătari Profesioniști</title>
+    <meta name="description" content="Personal de TOP by Theo & Tzepy - Servicii premium de închiriere ospătari profesioniști pentru restaurante, evenimente și ocazii speciale.">
+    <meta name="keywords" content="închiriere ospătari, personal horeca, chelneri profesioniști, servire evenimente, personal restaurant, Theo & Tzepy">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#1A1A1A",
+                        secondary: "#2C3E50",
+                        accent: "#3B82F6", // Albastru deschis modern
+                        "light-blue": "#E0F2FE",
+                        "light-gray": "#F8F9FA",
+                        "dark-gray": "#2C3E50"
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                        'heading': ['Montserrat', 'sans-serif']
+                    },
+                    spacing: {
+                        '128': '32rem',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .blue-gradient {
+            background: linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%);
+        }
+        .blue-light {
+            background-color: #E0F2FE;
+        }
+        .blue-hover:hover {
+            background-color: #1D4ED8;
+        }
+        .whatsapp-btn {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+        }
+        .whatsapp-btn:hover {
+            background: linear-gradient(135deg, #128C7E 0%, #075E54 100%);
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-white font-sans text-gray-800">
+    <!-- Buton WhatsApp fix -->
+    <a href="https://wa.me/40774656650?text=Salut!%20Am%20o%20întrebare%20despre%20serviciile%20voastre." 
+       target="_blank"
+       class="fixed bottom-6 left-6 z-50 whatsapp-btn text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg transition transform hover:scale-105">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- CTA fix pentru rezervare -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <a href="#contact" class="blue-gradient text-white px-6 py-3 rounded-full shadow-lg font-bold flex items-center blue-hover transition duration-300 transform hover:scale-105">
+            <i class="fas fa-calendar-check mr-2"></i> Rezervă Acum
+        </a>
+    </div>
+
+    <!-- Navigare Simplă -->
+    <header class="sticky top-0 z-40 bg-white shadow-sm">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 blue-gradient rounded-full flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">T&T</span>
+                    </div>
+                    <div>
+                        <div class="text-xl font-bold text-primary font-heading">Personal de TOP</div>
+                        <div class="text-sm text-gray-500">by Theo & Tzepy</div>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#acasa" class="text-gray-700 hover:text-accent font-medium transition duration-200">Acasă</a>
+                    <a href="#despre" class="text-gray-700 hover:text-accent font-medium transition duration-200">Despre Noi</a>
+                    <a href="#servicii" class="text-gray-700 hover:text-accent font-medium transition duration-200">Servicii</a>
+                    <a href="#testimoniale" class="text-gray-700 hover:text-accent font-medium transition duration-200">Recenzii</a>
+                    <a href="#contact" class="text-gray-700 hover:text-accent font-medium transition duration-200">Contact</a>
+                </div>
+                
+                <div class="flex items-center">
+                    <a href="#contact" class="blue-gradient text-white px-6 py-2 rounded-lg font-medium blue-hover transition duration-300 mr-4 hidden md:inline-block">Rezervă Acum</a>
+                    <!-- Link pentru apel direct (vizibil doar pe mobil) -->
+                    <a href="tel:+40774656650" class="md:hidden bg-green-500 text-white px-4 py-2 rounded-lg font-medium hover:bg-green-600 transition duration-300 flex items-center">
+                        <i class="fas fa-phone mr-2"></i> Sună
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section Simplă -->
+    <section id="acasa" class="py-16 md:py-24 bg-gradient-to-b from-blue-50 to-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h1 class="text-4xl md:text-5xl font-bold text-primary mb-6 font-heading">
+                    Ospătari <span class="text-accent">Profesioniști</span><br>Pentru Orice Eveniment
+                </h1>
+                <p class="text-xl text-gray-600 mb-8">
+                    Personal de TOP by Theo & Tzepy oferă ospătari calificați, cu experiență și dedicare, pentru a transforma orice eveniment într-o experiență memorabilă.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#contact" class="blue-gradient text-white px-8 py-3 rounded-lg font-bold blue-hover transition duration-300 transform hover:scale-105">Rezervă Ospătari</a>
+                    <a href="tel:+40774656650" class="bg-green-500 text-white px-8 py-3 rounded-lg font-bold hover:bg-green-600 transition duration-300 transform hover:scale-105">
+                        <i class="fas fa-phone mr-2"></i> Sună Acum
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Imagine Hero -->
+            <div class="mt-16 max-w-4xl mx-auto">
+                <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Ospătari profesioniști servind la un eveniment elegant" class="w-full rounded-xl shadow-lg">
+            </div>
+        </div>
+    </section>
+
+    <!-- Despre Noi -->
+    <section id="despre" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-primary mb-4 font-heading">Despre <span class="text-accent">Theo & Tzepy</span></h2>
+                    <p class="text-lg text-gray-600">Suntem pasionați de ospitalitate și excelență în servire</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-2xl font-bold text-primary mb-4">Misiunea Noastră</h3>
+                        <p class="text-gray-600 mb-4">
+                            La Personal de TOP, credem că fiecare eveniment merită servire impecabilă. Selectăm cu grijă fiecare ospătar, asigurându-ne că au experiența, profesionalismul și pasiunea necesare.
+                        </p>
+                        <p class="text-gray-600">
+                            Theo și Tzepy, cu peste 15 ani experiență în industria horeca, au creat acest serviciu pentru a oferi clienților lor acces la cei mai buni profesioniști din domeniu.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="blue-light p-6 rounded-lg text-center">
+                            <div class="text-3xl font-bold text-accent mb-2">50+</div>
+                            <div class="text-gray-700">Ospătari Activi</div>
+                        </div>
+                        <div class="blue-light p-6 rounded-lg text-center">
+                            <div class="text-3xl font-bold text-accent mb-2">200+</div>
+                            <div class="text-gray-700">Evenimente Servite</div>
+                        </div>
+                        <div class="blue-light p-6 rounded-lg text-center">
+                            <div class="text-3xl font-bold text-accent mb-2">24/7</div>
+                            <div class="text-gray-700">Disponibilitate</div>
+                        </div>
+                        <div class="blue-light p-6 rounded-lg text-center">
+                            <div class="text-3xl font-bold text-accent mb-2">15+</div>
+                            <div class="text-gray-700">Ani Experiență</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicii -->
+    <section id="servicii" class="py-16 blue-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-primary mb-4 font-heading">Serviciile <span class="text-accent">Noastre</span></h2>
+                <p class="text-lg text-gray-600">Oferim soluții complete pentru toate tipurile de evenimente</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="w-16 h-16 blue-gradient rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-glass-cheers text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-4 text-center">Evenimente Sociale</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Nunți și Botezuri
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Aniversări
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Petreceri Private
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="w-16 h-16 blue-gradient rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-briefcase text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-4 text-center">Evenimente Corporate</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Conferințe
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Gala Awards
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Lansări de Produs
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="w-16 h-16 blue-gradient rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-utensils text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-4 text-center">Restaurante</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Personal Suplimentar
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Evenimente Speciale
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            Sezoane de Vârf
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoniale -->
+    <section id="testimoniale" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-primary mb-4 font-heading">Ce Spun <span class="text-accent">Clienții</span></h2>
+                <p class="text-lg text-gray-600">Poveștile de succes ale partenerilor noștri</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-blue-50 p-6 rounded-xl hover:shadow-lg transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="text-accent text-2xl mr-2">★★★★★</div>
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"Ospătarii trimiși de Theo & Tzepy au fost excepționali! Profesionalism, atenție la detalii și o atitudine pozitivă. Totul a decurs perfect la nunta noastră."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-accent text-white rounded-full flex items-center justify-center mr-3 font-bold">MP</div>
+                        <div>
+                            <div class="font-bold">Maria Popescu</div>
+                            <div class="text-sm text-gray-500">Nuntă, București</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-blue-50 p-6 rounded-xl hover:shadow-lg transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="text-accent text-2xl mr-2">★★★★★</div>
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"Pentru conferința anuală a companiei noastre, am avut nevoie de 8 ospătari profesioniști. Echipa Personal de TOP a depășit așteptările. Recomand cu încredere!"</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-accent text-white rounded-full flex items-center justify-center mr-3 font-bold">AI</div>
+                        <div>
+                            <div class="font-bold">Andrei Ionescu</div>
+                            <div class="text-sm text-gray-500">Director Evenimente, TechCorp</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-blue-50 p-6 rounded-xl hover:shadow-lg transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="text-accent text-2xl mr-2">★★★★★</div>
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"Restaurantul nostru a avut nevoie de personal suplimentar în sezonul de vară. Theo & Tzepy au furnizat exact ce ne trebuia - ospătari experimentați și flexibili. Mulțumim!"</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-accent text-white rounded-full flex items-center justify-center mr-3 font-bold">RD</div>
+                        <div>
+                            <div class="font-bold">Roxana Dumitru</div>
+                            <div class="text-sm text-gray-500">Manager Restaurant</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-primary mb-4 font-heading">Rezervă <span class="text-accent">Ospătari</span></h2>
+                    <p class="text-lg text-gray-600">Completează formularul și te vom contacta în cel mai scurt timp</p>
+                </div>
+                
+                <div class="bg-blue-50 rounded-2xl p-8 md:p-12 shadow-lg">
+                    <form id="contactForm" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-gray-700 font-medium mb-2">Nume și Prenume *</label>
+                                <input type="text" id="name" name="name" required 
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent outline-none">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-gray-700 font-medium mb-2">Telefon *</label>
+                                <input type="tel" id="phone" name="phone" required 
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent outline-none" 
+                                       placeholder="+40 ___ ___ ___">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Email *</label>
+                            <input type="email" id="email" name="email" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent outline-none"
+                                   placeholder="personaldetop@gmail.com">
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="eventType" class="block text-gray-700 font-medium mb-2">Tip Eveniment *</label>
+                                <select id="eventType" name="eventType" required 
+                                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent outline-none">
+                                    <option value="">Selectează tipul evenimentului</option>
+                                    <option value="wedding">Nuntă</option>
+                                    <option value="corporate">Eveniment Corporate</option>
+                                    <option value="restaurant">Restaurant</option>
+                                    <option value="birthday">Aniversare</option>
+                                    <option value="baptism">Botez</option>
+                                    <option value="conference">Conferință</option>
+                                    <option value="other">Alt tip</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="serviceType" class="block text-gray-700 font-medium mb-2">Tip Servire</label>
+                                <select id="serviceType" name="serviceType"
+                                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent outline-none">
+                                    <option value="">Alegeți tipul</option>
+                                    <option value="buffet">Buffet</option>
+                                    <option value="la-carte">À la carte</option>
+                                    <option value="cocktail">Cocktail</option>
+                                    <option value="mix">Mix</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-3 gap-6">
+                            <div>
+                                <label for="date" class="block text-gray-700 font-medium mb-2">Data Eveniment *</label>
+                                <input type="date" id="date" name="date" required 
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent outline-none">
+                            </div>
+                            <div>
+                                <label for="staffCount" class="block text-gray-700 font-medium mb-2">Număr Ospătari *</label>
+                                <select id="staffCount" name="staffCount" required 
+                                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent outline-none">
+                                    <option value="">Selectează numărul</option>
+                                    <option value="1-3">1-3 ospătari</option>
+                                    <option value="4-6">4-6 ospătari</option>
+                                    <option value="7-10">7-10 ospătari</option>
+                                    <option value="10+">Peste 10 ospătari</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="guests" class="block text-gray-700 font-medium mb-2">Număr Invitați</label>
+                                <input type="number" id="guests" name="guests" min="1"
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent outline-none"
+                                       placeholder="Ex: 100">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Detalii Eveniment</label>
+                            <textarea id="message" name="message" rows="4" 
+                                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent outline-none"
+                                      placeholder="Descrie evenimentul tău, locația, orice cerințe speciale, meniu etc..."></textarea>
+                        </div>
+                        
+                        <div class="text-center">
+                            <button type="submit" id="submitBtn"
+                                    class="blue-gradient text-white px-8 py-4 rounded-lg font-bold text-lg blue-hover transition duration-300 transform hover:scale-105">
+                                Trimite Cererea
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
+                            <span class="text-primary font-bold text-lg">T&T</span>
+                        </div>
+                        <div>
+                            <div class="text-xl font-bold font-heading">Personal de TOP</div>
+                            <div class="text-gray-300">by Theo & Tzepy</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 max-w-md">
+                        Oferim servicii de închiriere ospătari profesioniști pentru evenimente de orice dimensiune și complexitate.
+                    </p>
+                </div>
+                
+                <div class="text-center md:text-right">
+                    <h4 class="text-lg font-bold mb-4 font-heading">Contact</h4>
+                    <div class="space-y-2">
+                        <div class="flex items-center justify-center md:justify-end space-x-2">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+40774656650" class="hover:text-accent transition duration-200">+40 774 656 650</a>
+                        </div>
+                        <div class="flex items-center justify-center md:justify-end space-x-2">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:personaldetop@gmail.com" class="hover:text-accent transition duration-200">personaldetop@gmail.com</a>
+                        </div>
+                        <div class="flex items-center justify-center md:justify-end space-x-2">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>București, România</span>
+                        </div>
+                    </div>     
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/20 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2024 Personal de TOP by Theo & Tzepy. Toate drepturile rezervate.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script>
+        // Form submission handler
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const submitBtn = document.getElementById('submitBtn');
+            const originalText = submitBtn.innerHTML;
+            
+            // Show loading state
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> Se trimite...';
+            submitBtn.disabled = true;
+            
+            // Get form data
+            const formData = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                email: document.getElementById('email').value,
+                eventType: document.getElementById('eventType').value,
+                serviceType: document.getElementById('serviceType').value,
+                date: document.getElementById('date').value,
+                staffCount: document.getElementById('staffCount').value,
+                guests: document.getElementById('guests').value,
+                message: document.getElementById('message').value
+            };
+            
+            // Simulate API call
+            setTimeout(() => {
+                // Success message
+                alert("✅ Cererea ta a fost trimisă cu succes!\n\nVei fi contactat în cel mai scurt timp pentru confirmare și detalii.\n\nVă mulțumim pentru încrederea acordată!");
+                
+                // Reset form
+                this.reset();
+                
+                // Reset button
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                
+                // Scroll to top
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }, 1500);
+        });
+        
+        // Set minimum date for event date (today)
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('date').min = today;
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Schema markup for SEO
+        const schemaScript = document.createElement('script');
+        schemaScript.type = 'application/ld+json';
+        schemaScript.textContent = JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "ProfessionalService",
+            "name": "Personal de TOP by Theo & Tzepy",
+            "description": "Servicii premium de închiriere ospătari profesioniști pentru evenimente și restaurante.",
+            "telephone": "+40774656650",
+            "email": "personaldetop@gmail.com",
+            "areaServed": "România",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "București",
+                "addressCountry": "RO"
+            }
+        });
+        document.head.appendChild(schemaScript);
+    </script>
+</body>
+</html>
